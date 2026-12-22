@@ -301,6 +301,10 @@ type ProfileSummary struct {
 	MaxLoadAvg5          *float64 `json:"max_load_avg5,omitempty"`
 	DiskSpaceTotalGB     *float64 `json:"disk_space_total,omitempty"`
 	DiskSpaceFreeGB      *float64 `json:"disk_space_free,omitempty"`
+
+	CPUPressureWaitingSeconds *float64 `json:"cpu_pressure_waiting_seconds,omitempty"`
+	IOPressureWaitingSeconds  *float64 `json:"io_pressure_waiting_seconds,omitempty"`
+	IOPressureStalledSeconds  *float64 `json:"io_pressure_stalled_seconds,omitempty"`
 }
 
 // ProfileSnapshot matches the controller's detailed snapshot response. Byte
@@ -330,4 +334,8 @@ type ProfileSnapshot struct {
 	DiskWriteTotalBytes     *float64 `json:"disk_write_total,omitempty"`
 	NetworkReadTotalBytes   *float64 `json:"network_read_total,omitempty"`
 	NetworkWriteTotalBytes  *float64 `json:"network_write_total,omitempty"`
+
+	CPUPressureWaitingSeconds *float64 `json:"cpu_pressure_waiting_seconds,omitempty"`
+	IOPressureWaitingSeconds  *float64 `json:"io_pressure_waiting_seconds,omitempty"`
+	IOPressureStalledSeconds  *float64 `json:"io_pressure_stalled_seconds,omitempty"`
 }
